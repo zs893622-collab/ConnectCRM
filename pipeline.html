@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectCRM - Sales Pipeline</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>ConnectCRM</h2>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="leads.html">Leads</a></li>
+            <li class="active"><a href="pipeline.html">Sales Pipeline</a></li>
+            <li><a href="followups.html">Follow-ups</a></li>
+            <li><a href="activities.html">Activity History</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Sales Pipeline</h1>
+            <p>Track and manage your sales opportunities</p>
+        </header>
+
+        <section class="pipeline-summary">
+            <h2>Lead Overview</h2>
+            <p id="totalLeads">Total Leads: 0</p>
+        </section>
+
+        <section class="pipeline-container">
+
+            <div class="pipeline-column">
+                <h3>New</h3>
+                <div id="newLeads" class="pipeline-list"></div>
+            </div>
+
+            <div class="pipeline-column">
+                <h3>Contacted</h3>
+                <div id="contactedLeads" class="pipeline-list"></div>
+            </div>
+
+            <div class="pipeline-column">
+                <h3>Interested</h3>
+                <div id="interestedLeads" class="pipeline-list"></div>
+            </div>
+
+            <div class="pipeline-column">
+                <h3>Converted</h3>
+                <div id="convertedLeads" class="pipeline-list"></div>
+            </div>
+
+            <div class="pipeline-column">
+                <h3>Lost</h3>
+                <div id="lostLeads" class="pipeline-list"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/pipeline.js"></script>
+
+</body>
+</html>

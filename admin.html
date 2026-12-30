@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - ConnectCRM</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>ConnectCRM</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="leads.html">Leads</a></li>
+            <li><a href="pipeline.html">Sales Pipeline</a></li>
+            <li><a href="followups.html">Follow-ups</a></li>
+            <li><a href="activities.html">Activity History</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="admin.html">Admin Dashboard</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Admin Dashboard</h1>
+        <p>Overall CRM system overview</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Customers</h3>
+                <h2 id="adminCustomers">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Leads</h3>
+                <h2 id="adminLeads">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Follow-ups</h3>
+                <h2 id="adminFollowups">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Activities</h3>
+                <h2 id="adminActivities">0</h2>
+            </div>
+
+        </div>
+
+        <h2>Lead Status Overview</h2>
+
+        <div class="recent">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Lead Status</th>
+                        <th>Total Leads</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>New</td>
+                        <td id="adminNew">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Contacted</td>
+                        <td id="adminContacted">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Interested</td>
+                        <td id="adminInterested">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Converted</td>
+                        <td id="adminConverted">0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Lost</td>
+                        <td id="adminLost">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

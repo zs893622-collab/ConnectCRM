@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectCRM - Activity History</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>ConnectCRM</h2>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="leads.html">Leads</a></li>
+            <li><a href="pipeline.html">Sales Pipeline</a></li>
+            <li><a href="followups.html">Follow-ups</a></li>
+            <li class="active"><a href="activities.html">Activity History</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Activity History</h1>
+            <p>Track all customer interactions and activities</p>
+        </header>
+
+        <section class="customer-form">
+
+            <h2>Add New Activity</h2>
+
+            <form id="activityForm">
+
+                <input type="hidden" id="activityId">
+
+                <label>Customer / Lead Name</label>
+                <input type="text" id="activityName"
+                    placeholder="Enter customer or lead name" required>
+
+                <label>Activity Type</label>
+                <select id="activityType" required>
+                    <option value="">Select Activity</option>
+                    <option value="Phone Call">Phone Call</option>
+                    <option value="Email">Email</option>
+                    <option value="Meeting">Meeting</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label>Activity Description</label>
+                <textarea id="activityDescription"
+                    placeholder="Enter activity details"
+                    rows="4" required></textarea>
+
+                <label>Activity Date</label>
+                <input type="date" id="activityDate" required>
+
+                <button type="submit" id="activitySaveBtn">
+                    Add Activity
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="recent">
+
+            <h2>Activity Records</h2>
+
+            <input type="text" id="activitySearch"
+                placeholder="Search activities...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer / Lead</th>
+                        <th>Activity Type</th>
+                        <th>Description</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="activityTable"></tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/activities.js"></script>
+
+</body>
+</html>

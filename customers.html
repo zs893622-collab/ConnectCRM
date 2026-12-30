@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectCRM - Customers</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>ConnectCRM</h2>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li class="active">
+                <a href="customers.html">Customers</a>
+            </li>
+            <li><a href="leads.html">Leads</a></li>
+            <li><a href="pipeline.html">Sales Pipeline</a></li>
+            <li><a href="followups.html">Follow-ups</a></li>
+            <li><a href="activities.html">Activity History</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Customer Management</h1>
+            <p>Manage your customer information</p>
+        </header>
+
+        <section class="customer-form">
+
+            <h2>Add Customer</h2>
+
+            <form id="customerForm">
+
+                <input type="hidden" id="customerId">
+
+                <label>Customer Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter customer name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter email address" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter phone number" required>
+
+                <label>Company</label>
+                <input type="text" id="company"
+                    placeholder="Enter company name" required>
+
+                <button type="submit" id="saveBtn">
+                    Add Customer
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="recent">
+
+            <h2>Customer Records</h2>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search customers..."
+            >
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Company</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="customerTable">
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/customers.js"></script>
+
+</body>
+</html>

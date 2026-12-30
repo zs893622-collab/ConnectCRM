@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectCRM - Lead Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>ConnectCRM</h2>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li class="active"><a href="leads.html">Leads</a></li>
+            <li><a href="pipeline.html">Sales Pipeline</a></li>
+            <li><a href="followups.html">Follow-ups</a></li>
+            <li><a href="activities.html">Activity History</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Lead Management</h1>
+            <p>Manage and track potential customers</p>
+        </header>
+
+        <section class="customer-form">
+
+            <h2>Add New Lead</h2>
+
+            <form id="leadForm">
+
+                <input type="hidden" id="leadId">
+
+                <label>Lead Name</label>
+                <input type="text" id="leadName"
+                    placeholder="Enter lead name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="leadEmail"
+                    placeholder="Enter email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="leadPhone"
+                    placeholder="Enter phone number" required>
+
+                <label>Sales Representative</label>
+                <select id="representative" required>
+                    <option value="">Select Representative</option>
+                    <option value="Rahul">Rahul</option>
+                    <option value="Priya">Priya</option>
+                    <option value="Amit">Amit</option>
+                    <option value="Neha">Neha</option>
+                </select>
+
+                <label>Lead Status</label>
+                <select id="leadStatus" required>
+                    <option value="New">New</option>
+                    <option value="Contacted">Contacted</option>
+                    <option value="Interested">Interested</option>
+                    <option value="Converted">Converted</option>
+                    <option value="Lost">Lost</option>
+                </select>
+
+                <button type="submit" id="leadSaveBtn">
+                    Add Lead
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="recent">
+
+            <h2>Lead Records</h2>
+
+            <input type="text" id="leadSearch"
+                placeholder="Search leads...">
+
+            <select id="statusFilter">
+                <option value="All">All Statuses</option>
+                <option value="New">New</option>
+                <option value="Contacted">Contacted</option>
+                <option value="Interested">Interested</option>
+                <option value="Converted">Converted</option>
+                <option value="Lost">Lost</option>
+            </select>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Representative</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="leadTable"></tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/leads.js"></script>
+
+</body>
+</html>

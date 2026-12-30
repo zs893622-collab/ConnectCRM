@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectCRM - Follow-up Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>ConnectCRM</h2>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="leads.html">Leads</a></li>
+            <li><a href="pipeline.html">Sales Pipeline</a></li>
+            <li class="active"><a href="followups.html">Follow-ups</a></li>
+            <li><a href="activities.html">Activity History</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Follow-up Management</h1>
+            <p>Schedule and manage customer follow-ups</p>
+        </header>
+
+        <section class="customer-form">
+
+            <h2>Add Follow-up</h2>
+
+            <form id="followupForm">
+
+                <input type="hidden" id="followupId">
+
+                <label>Customer / Lead Name</label>
+                <input type="text" id="personName"
+                    placeholder="Enter customer or lead name" required>
+
+                <label>Follow-up Date</label>
+                <input type="date" id="followupDate" required>
+
+                <label>Discussion Notes</label>
+                <textarea id="followupNotes"
+                    placeholder="Enter discussion notes"
+                    rows="4" required></textarea>
+
+                <label>Follow-up Status</label>
+                <select id="followupStatus">
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                    <option value="Rescheduled">Rescheduled</option>
+                </select>
+
+                <button type="submit" id="followupSaveBtn">
+                    Add Follow-up
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="recent">
+
+            <h2>Follow-up Records</h2>
+
+            <input type="text" id="followupSearch"
+                placeholder="Search follow-ups...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer / Lead</th>
+                        <th>Date</th>
+                        <th>Notes</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="followupTable"></tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/followups.js"></script>
+
+</body>
+</html>
